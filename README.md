@@ -36,19 +36,11 @@ I enjoy turning raw data into reliable, analytics-ready systems — from ingesti
 
 ## Experience & Training
 
-### Huawei Big Data Associate Trainee
+### Huawei Big Data Associate — Professional Training
 **Huawei Big Data Associate Training Program**  
 **August 4 – August 30, 2026** · **80 training hours** · **Final score: 95%**
 
-Completed an intensive, hands-on program focused on Big Data technologies, distributed processing, and the Hadoop and Huawei Big Data ecosystem. The training included practical exercises and a graduation project applying the concepts in a working environment.
-
-**Technologies covered**
-- **Hadoop ecosystem:** HDFS, MapReduce, YARN
-- **Distributed processing:** Apache Spark, Apache Flink
-- **Data storage & querying:** Hive, HBase, SQL
-- **Streaming & messaging:** Apache Kafka, Apache Flume
-- **Search & coordination:** Elasticsearch, Apache ZooKeeper
-- **Programming & environment:** Python, Linux, Jupyter Notebook
+Completed the Huawei Big Data Associate training program, strengthening my foundation in Big Data and distributed data processing. Achieved a **95% final score** across **80 hours** of training.
 
 [View Huawei Big Data Associate Certificate](https://github.com/Saadawy-AI/Certifications/blob/main/09_Huawei_Big_Data_Associate_Certificate.pdf)
 
