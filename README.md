@@ -20,7 +20,7 @@
 
 ## About
 
-I'm a final-year **B.Sc. Computer Science & Artificial Intelligence student at Minya National University (Class of 2027)**, focused on building end-to-end data engineering solutions.
+I'm a B.Sc. student in the **AI Department, Faculty of Computers & Artificial Intelligence, Minia National University**, with expected graduation in **2027**. My focus is building end-to-end data engineering solutions.
 
 I enjoy turning raw data into reliable, analytics-ready systems — from ingestion and transformation to distributed processing, orchestration, storage, and visualization. My hands-on work spans batch and streaming pipelines, data lake architectures, dimensional modeling, and machine learning applications.
 
