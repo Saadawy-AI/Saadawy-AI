@@ -4,7 +4,8 @@
 
 <h1 align="center">Muhammad Mostafa Saadawy Amin</h1>
 
-<h3 align="center">Data Engineer · Data Platforms · Distributed Systems · Analytics Engineering</h3>
+<h3 align="center">Data Engineer | Big Data & Distributed Systems | Analytics Engineering</h3>
+<p align="center"><em>Building reliable data platforms — from raw events to trusted, decision-ready data.</em></p>
 
 <p align="center">
   <a href="https://saadawy-portfolio.vercel.app">Portfolio</a> ·
@@ -14,6 +15,16 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Saadawy-AI&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white" alt="Apache Spark" />
+  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 ---
@@ -28,8 +39,9 @@ I work across the data lifecycle: ingestion, validation, batch and streaming pro
 
 ## Engineering Highlights
 
-- **Distributed Big Data Platform:** Built a four-device Kubernetes (K3s) environment with three Spark worker nodes, **32 CPU cores**, and approximately **20 GiB RAM**, connected through a Tailscale mesh network.
-- **Data Lake Architecture:** Implemented Bronze, Silver, and Gold storage layers on MinIO, with Spark for distributed processing and Airflow for pipeline orchestration.
+- **End-to-End Data Platform:** Developing EAQI, an air-quality data platform covering **Egypt's 27 governorates**, with source ingestion, Kafka-compatible event transport, Databricks / Spark processing, ADLS Gen2 lakehouse layers, Airflow orchestration, and Streamlit consumption.
+- **Distributed Big Data Infrastructure:** Built a four-device Kubernetes (K3s) environment with three Spark worker nodes, **32 CPU cores**, and approximately **20 GiB RAM**, connected through a Tailscale mesh network.
+- **Lakehouse & Data Modeling:** Designed Bronze, Silver, and Gold data layers, dimensional warehouse models, and data-processing workflows using Spark, MinIO, and Airflow.
 - **Batch & Streaming:** Worked with Apache Spark, PySpark, Kafka, and Spark Structured Streaming to build data processing workflows.
 - **Analytics Engineering:** Developed an OLTP-to-warehouse pipeline using **Star Schema** modeling, then added XGBoost-based sales forecasting and a Streamlit dashboard.
 - **Applied Machine Learning:** Built end-to-end predictive applications, including a road-collision severity model with **92.6% accuracy** using CatBoost.
@@ -100,6 +112,26 @@ An end-to-end air-quality data engineering and analytics platform built around E
 **Stack:** Python · SQL · Apache Kafka · Azure Event Hubs · Apache Spark · PySpark · Azure Databricks · ADLS Gen2 · Delta Lake · Apache Airflow · PostgreSQL · Docker · Streamlit · Pytest · Ruff
 
 [Repository](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform) · [Live Analytics](https://egypt-air-quality-intelligence-platform-kzg4nyxhvzpkcgmgjqpzvg.streamlit.app/) · [Architecture & Project Map](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/PROJECT_MAP.md)
+
+<details>
+  <summary><strong>Explore platform screenshots</strong></summary>
+  <p align="center">
+    <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/assets/screenshots/01_Kafka_Streaming_and_Topics.png">
+      <img src="https://raw.githubusercontent.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/main/docs/assets/screenshots/01_Kafka_Streaming_and_Topics.png" alt="Kafka streaming and topic monitoring" width="31%" />
+    </a>
+    <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/assets/screenshots/03_Airflow_Orchestration.jpg">
+      <img src="https://raw.githubusercontent.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/main/docs/assets/screenshots/03_Airflow_Orchestration.jpg" alt="Airflow orchestration interface" width="31%" />
+    </a>
+    <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/assets/screenshots/04_Platform_Operations_Center.jpg">
+      <img src="https://raw.githubusercontent.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/main/docs/assets/screenshots/04_Platform_Operations_Center.jpg" alt="Platform Operations Center" width="31%" />
+    </a>
+  </p>
+  <p align="center">
+    <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/assets/screenshots/05_Streamlit_Analytics_and_Research.jpg">
+      <img src="https://raw.githubusercontent.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/main/docs/assets/screenshots/05_Streamlit_Analytics_and_Research.jpg" alt="Streamlit analytics and research views" width="70%" />
+    </a>
+  </p>
+</details>
 
 ### 2. FHVHV Distributed Data Cluster — Big Data & ML Platform
 
