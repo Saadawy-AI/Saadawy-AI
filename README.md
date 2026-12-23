@@ -4,7 +4,7 @@
 
 <h1 align="center">Muhammad Mostafa Saadawy Amin</h1>
 
-<h3 align="center">Data Engineer | Big Data & Distributed Systems | Analytics Engineering</h3>
+<h3 align="center">Data Engineer · Data Platforms · Distributed Systems · Analytics Engineering</h3>
 
 <p align="center">
   <a href="https://saadawy-portfolio.vercel.app">Portfolio</a> ·
@@ -20,11 +20,11 @@
 
 ## About
 
-I'm a B.Sc. student in the **AI Department, Faculty of Computers & Artificial Intelligence, Minia National University**, with expected graduation in **2027**. My focus is building end-to-end data engineering solutions.
+I'm a **Computer Science & Artificial Intelligence undergraduate at Minia National University**, with expected graduation in **2027**, focused on building dependable data platforms and distributed data systems.
 
-I enjoy turning raw data into reliable, analytics-ready systems — from ingestion and transformation to distributed processing, orchestration, storage, and visualization. My hands-on work spans batch and streaming pipelines, data lake architectures, dimensional modeling, and machine learning applications.
+I work across the data lifecycle: ingestion, validation, batch and streaming processing, orchestration, lakehouse storage, dimensional modeling, and analytics. I enjoy turning complex source data into well-governed datasets and applications that people can use with confidence.
 
-**Currently open to Data Engineering Internships and Junior Data Engineer opportunities** in Cairo, hybrid, or remote.
+**Open to Data Engineering Internships and Junior Data Engineer opportunities** in Cairo, hybrid, or remote.
 
 ## Engineering Highlights
 
@@ -66,7 +66,43 @@ Completed the Huawei Big Data Associate training program, strengthening my found
 
 ## Featured Projects
 
-### 1. FHVHV Distributed Data Cluster — Big Data & ML Platform
+### ⭐ 1. Egypt Air Quality Intelligence Platform (EAQI) — End-to-End Data Platform
+
+An end-to-end air-quality data engineering and analytics platform built around Egypt's **27 governorates**. EAQI brings together source ingestion, event streaming, distributed processing, lakehouse storage, orchestration, data-quality controls, operational monitoring, and public-facing analytics.
+
+<p align="center">
+  <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform">
+    <img src="https://raw.githubusercontent.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/main/docs/assets/screenshots/00_System_Architecture.jpg" alt="Egypt Air Quality Intelligence Platform architecture" width="96%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/actions/workflows/ci.yml"><img src="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/actions/workflows/ci.yml/badge.svg?branch=main" alt="EAQI CI status" /></a>
+  <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/actions/workflows/security-secrets.yml"><img src="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/actions/workflows/security-secrets.yml/badge.svg?branch=main" alt="EAQI secret scanning" /></a>
+  <a href="https://egypt-air-quality-intelligence-platform-kzg4nyxhvzpkcgmgjqpzvg.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Analytics-Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Live analytics dashboard" /></a>
+</p>
+
+**Architecture**
+- **Ingestion & transport:** Python ingestion, normalization, validation, lineage, and Azure Event Hubs using the Kafka protocol; local Kafka supports development and diagnostics.
+- **Lakehouse & processing:** ADLS Gen2 organized into **Bronze → Silver → Gold**, with Azure Databricks, PySpark, and Delta Lake for distributed processing and curated datasets.
+- **Orchestration:** Apache Airflow coordinates ingestion, Databricks workflows, publication checks, retries, and platform-health monitoring.
+- **Operational boundaries:** A separate Platform Operations control plane handles telemetry, notifications, audit history, and service health; operational PostgreSQL is kept distinct from analytical lakehouse outputs.
+- **Consumption:** Streamlit experiences expose validated AQI monitoring, monthly and historical analytics, seasonal analysis, and governed research outputs.
+
+**Data engineering highlights**
+- Source-aware data contracts, validation, and lineage across provider event time, retrieval time, model vintage, and publication time.
+- UTC event-time handling with Africa/Cairo reporting conventions.
+- Dimensional analytics and explicit completeness checks for governorate-level products.
+- Separate operational products from exploratory machine-learning research.
+
+**ML governance:** The five-day PM2.5 / PM10 experiment is explicitly **research-only** and is not presented as an approved operational forecast or regulatory air-quality guidance.
+
+**Stack:** Python · SQL · Apache Kafka · Azure Event Hubs · Apache Spark · PySpark · Azure Databricks · ADLS Gen2 · Delta Lake · Apache Airflow · PostgreSQL · Docker · Streamlit · Pytest · Ruff
+
+[Repository](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform) · [Live Analytics](https://egypt-air-quality-intelligence-platform-kzg4nyxhvzpkcgmgjqpzvg.streamlit.app/) · [Architecture & Project Map](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/PROJECT_MAP.md)
+
+### 2. FHVHV Distributed Data Cluster — Big Data & ML Platform
+
 An end-to-end platform for NYC For-Hire Vehicle trip-duration prediction, deployed across a **four-device K3s cluster**. It brings together distributed data processing, lake storage, orchestration, streaming infrastructure, and machine learning.
 
 **Highlights**
@@ -80,7 +116,8 @@ An end-to-end platform for NYC For-Hire Vehicle trip-duration prediction, deploy
 
 [Repository](https://github.com/Saadawy-AI/fhvhv-distributed-data-cluster) · [Live Dashboard](https://fhvhv-distributed-data-cluster.streamlit.app/)
 
-### 2. IKEA Shopping — Data Engineering & ML Platform
+### 3. IKEA Shopping — Data Engineering & ML Platform
+
 An end-to-end analytics platform that extends an operational Java Swing and SQL Server application with synthetic transactional data, a dimensional ETL pipeline, sales forecasting, and a deployed dashboard.
 
 **Highlights**
@@ -93,7 +130,8 @@ An end-to-end analytics platform that extends an operational Java Swing and SQL 
 
 [Repository](https://github.com/Saadawy-AI/Ikea-Shopping-Data-ML-Platform) · [Live Dashboard](https://saadawy-ai-ikea-shopping-dashboardapp-kpdswe.streamlit.app/)
 
-### 3. Smart City — Real-Time Data Pipeline
+### 4. Smart City — Real-Time Data Pipeline
+
 A real-time streaming platform that simulates a smart-city IoT environment, including vehicle telemetry, traffic, weather, GPS, and emergency events.
 
 **Highlights**
@@ -105,7 +143,8 @@ A real-time streaming platform that simulates a smart-city IoT environment, incl
 
 [Repository](https://github.com/Saadawy-AI/SmartCity)
 
-### 4. Road Collision Severity Prediction
+### 5. Road Collision Severity Prediction
+
 A machine learning application that predicts road-collision severity from accident and environmental features.
 
 **Highlights**
@@ -122,8 +161,6 @@ A machine learning application that predicts road-collision severity from accide
 - [Spam Email Classifier](https://github.com/Saadawy-AI/spam-classifier-streamlit) — NLP classification with TF-IDF and a deployed Streamlit interface.
 - [FIFA 2022 Players Clustering](https://github.com/Saadawy-AI/FIFA-2022-Players-clustering) — exploratory analysis and unsupervised player segmentation.
 - [Breast Cancer Classification](https://github.com/Saadawy-AI/Breast-Canser-Model) — machine learning classification using the Wisconsin Breast Cancer dataset.
-
----
 
 ## Technical Skills
 
