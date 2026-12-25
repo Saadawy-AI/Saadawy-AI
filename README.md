@@ -183,7 +183,7 @@ A machine learning application that predicts road-collision severity from accide
 **Highlights**
 - Data cleaning, exploratory analysis, and feature engineering.
 - Model benchmarking and hyperparameter tuning.
-- **CatBoost achieved 92.6% accuracy** on the evaluated dataset.
+- CatBoost benchmarking and hyperparameter tuning, with leakage-aware evaluation; no unverified accuracy metric is published.
 - Interactive Streamlit application for predictions.
 
 **Stack:** Python · Pandas · NumPy · Scikit-learn · CatBoost · Streamlit
