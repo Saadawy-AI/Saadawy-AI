@@ -91,7 +91,7 @@ An end-to-end air-quality data engineering and analytics platform built around E
 <p align="center">
   <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/actions/workflows/ci.yml"><img src="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/actions/workflows/ci.yml/badge.svg?branch=main" alt="EAQI CI status" /></a>
   <a href="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/actions/workflows/security-secrets.yml"><img src="https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/actions/workflows/security-secrets.yml/badge.svg?branch=main" alt="EAQI secret scanning" /></a>
-  <a href="https://egypt-air-quality-intelligence-platform-kzg4nyxhvzpkcgmgjqpzvg.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Analytics-Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Live analytics dashboard" /></a>
+  <a href="https://egypt-air-quality-intelligence-platform.streamlit.app/"><img src="https://img.shields.io/badge/Live%20Analytics-Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Live analytics dashboard" /></a>
 </p>
 
 **Architecture**
@@ -113,7 +113,7 @@ An end-to-end air-quality data engineering and analytics platform built around E
 
 **Stack:** Python · SQL · Apache Kafka · Azure Event Hubs · Apache Spark · PySpark · Azure Databricks · ADLS Gen2 · Delta Lake · Apache Airflow · PostgreSQL · Docker · Streamlit · Pytest · Ruff
 
-[Repository](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform) · [Live Analytics](https://egypt-air-quality-intelligence-platform-kzg4nyxhvzpkcgmgjqpzvg.streamlit.app/) · [Architecture & Project Map](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/PROJECT_MAP.md) · [OLTP ERD (PNG)](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/architecture/erd/OLTP_OPERATIONS_ERD.png) · [Editable OLTP ERD (draw.io)](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/architecture/erd/OLTP_OPERATIONS_ERD.drawio) · [Data-source audit](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/reports/EAQI_SOURCE_CATALOG_CORRECTION_2026-12-25.md)
+[Repository](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform) · [Live Analytics](https://egypt-air-quality-intelligence-platform.streamlit.app/) · [Architecture & Project Map](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/PROJECT_MAP.md) · [OLTP ERD (PNG)](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/architecture/erd/OLTP_OPERATIONS_ERD.png) · [Editable OLTP ERD (draw.io)](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/architecture/erd/OLTP_OPERATIONS_ERD.drawio) · [Data-source audit](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/reports/EAQI_SOURCE_CATALOG_CORRECTION_2026-12-25.md)
 
 <details>
   <summary><strong>Explore platform screenshots</strong></summary>
