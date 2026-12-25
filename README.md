@@ -39,12 +39,12 @@ I work across the data lifecycle: ingestion, validation, batch and streaming pro
 
 ## Engineering Highlights
 
-- **End-to-End Data Platform:** Developing EAQI, an air-quality data platform covering **Egypt's 27 governorates**, with source ingestion, Kafka-compatible event transport, Databricks / Spark processing, ADLS Gen2 lakehouse layers, Airflow orchestration, and Streamlit consumption.
+- **End-to-End Data Platform:** Developing EAQI, an air-quality platform designed for **Egypt's 27 governorates**; actual feed availability and observation coverage vary by provider. Its architecture includes source ingestion, Kafka-compatible event transport, Databricks / Spark processing, ADLS Gen2 lakehouse layers, Airflow orchestration, and Streamlit consumption.
 - **Distributed Big Data Infrastructure:** Built a four-device Kubernetes (K3s) environment with three Spark worker nodes, **32 CPU cores**, and approximately **20 GiB RAM**, connected through a Tailscale mesh network.
 - **Lakehouse & Data Modeling:** Designed Bronze, Silver, and Gold data layers, dimensional warehouse models, and data-processing workflows using Spark, MinIO, and Airflow.
 - **Batch & Streaming:** Worked with Apache Spark, PySpark, Kafka, and Spark Structured Streaming to build data processing workflows.
 - **Analytics Engineering:** Developed an OLTP-to-warehouse pipeline using **Star Schema** modeling, then added XGBoost-based sales forecasting and a Streamlit dashboard.
-- **Applied Machine Learning:** Built end-to-end predictive applications, including a road-collision severity model with **92.6% accuracy** using CatBoost.
+- **Applied Machine Learning:** Built end-to-end predictive applications, including a CatBoost road-collision severity model with preprocessing, feature engineering, and leakage-aware evaluation.
 
 ## Experience & Training
 
@@ -98,7 +98,8 @@ An end-to-end air-quality data engineering and analytics platform built around E
 - **Ingestion & transport:** Python ingestion, normalization, validation, lineage, and Azure Event Hubs using the Kafka protocol; local Kafka supports development and diagnostics.
 - **Lakehouse & processing:** ADLS Gen2 organized into **Bronze → Silver → Gold**, with Azure Databricks, PySpark, and Delta Lake for distributed processing and curated datasets.
 - **Orchestration:** Apache Airflow coordinates ingestion, Databricks workflows, publication checks, retries, and platform-health monitoring.
-- **Operational boundaries:** A separate Platform Operations control plane handles telemetry, notifications, audit history, and service health; operational PostgreSQL is kept distinct from analytical lakehouse outputs.
+- **Operational PostgreSQL (verified local implementation):** A separate PostgreSQL 16 database, `egypt_air_operations`, with **10 public tables and 6 foreign-key relationships** for service inventory/telemetry, control-action audit, stored anomaly-alert history, and notification lifecycle. Airflow metadata lives in a separate PostgreSQL service; analytical dimensions and facts belong to the Databricks / Delta Lake warehouse, not PostgreSQL OLAP.
+- **Platform Operations Center:** A separate local six-tab Streamlit application for service telemetry, historical anomaly records, notifications, read-only Airflow visibility, database diagnostics, and audit. The 11 December 2026 local closeout recorded HTTP 200 and a Streamlit AppTest with zero exceptions. The hourly pollutant anomaly detector is parked; historical alert records do not imply live scoring.
 - **Consumption:** Streamlit experiences expose validated AQI monitoring, monthly and historical analytics, seasonal analysis, and governed research outputs.
 
 **Data engineering highlights**
@@ -111,7 +112,7 @@ An end-to-end air-quality data engineering and analytics platform built around E
 
 **Stack:** Python · SQL · Apache Kafka · Azure Event Hubs · Apache Spark · PySpark · Azure Databricks · ADLS Gen2 · Delta Lake · Apache Airflow · PostgreSQL · Docker · Streamlit · Pytest · Ruff
 
-[Repository](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform) · [Live Analytics](https://egypt-air-quality-intelligence-platform-kzg4nyxhvzpkcgmgjqpzvg.streamlit.app/) · [Architecture & Project Map](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/PROJECT_MAP.md)
+[Repository](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform) · [Live Analytics](https://egypt-air-quality-intelligence-platform-kzg4nyxhvzpkcgmgjqpzvg.streamlit.app/) · [Architecture & Project Map](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/PROJECT_MAP.md) · [OLTP ERD (PNG)](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/architecture/erd/OLTP_OPERATIONS_ERD.png) · [Editable OLTP ERD (draw.io)](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform/blob/main/docs/architecture/erd/OLTP_OPERATIONS_ERD.drawio)
 
 <details>
   <summary><strong>Explore platform screenshots</strong></summary>
