@@ -39,7 +39,7 @@ I work across the data lifecycle: ingestion, validation, batch and streaming pro
 
 ## Engineering Highlights
 
-- **End-to-End Data Platform:** Developing EAQI, an air-quality platform designed for **Egypt's 27 governorates**; actual feed availability and observation coverage vary by provider. Its architecture includes source ingestion, Kafka-compatible event transport, Databricks / Spark processing, ADLS Gen2 lakehouse layers, Airflow orchestration, and Streamlit consumption.
+- **End-to-End Data Platform:** Developing EAQI for a **27-governorate reporting scope**, with provider-specific coverage gates. It has three implemented external API adapters with distinct semantics: optional-key OpenAQ station/sensor measurements, Open-Meteo Air Quality CAMS Global model output, and Open-Meteo Weather grid forecasts. CAMS EAC4 / direct CAMS archives remain separate research products.
 - **Distributed Big Data Infrastructure:** Built a four-device Kubernetes (K3s) environment with three Spark worker nodes, **32 CPU cores**, and approximately **20 GiB RAM**, connected through a Tailscale mesh network.
 - **Lakehouse & Data Modeling:** Designed Bronze, Silver, and Gold data layers, dimensional warehouse models, and data-processing workflows using Spark, MinIO, and Airflow.
 - **Batch & Streaming:** Worked with Apache Spark, PySpark, Kafka, and Spark Structured Streaming to build data processing workflows.
@@ -100,6 +100,7 @@ An end-to-end air-quality data engineering and analytics platform built around E
 - **Orchestration:** Apache Airflow coordinates ingestion, Databricks workflows, publication checks, retries, and platform-health monitoring.
 - **Operational PostgreSQL (verified local implementation):** A separate PostgreSQL 16 database, `egypt_air_operations`, with **10 public tables and 6 foreign-key relationships** for service inventory/telemetry, control-action audit, stored anomaly-alert history, and notification lifecycle. Airflow metadata lives in a separate PostgreSQL service; analytical dimensions and facts belong to the Databricks / Delta Lake warehouse, not PostgreSQL OLAP.
 - **Platform Operations Center:** A separate local six-tab Streamlit application for service telemetry, historical anomaly records, notifications, read-only Airflow visibility, database diagnostics, and audit. The 11 December 2026 local closeout recorded HTTP 200 and a Streamlit AppTest with zero exceptions. The hourly pollutant anomaly detector is parked; historical alert records do not imply live scoring.
+- **Source and forecast governance:** OpenAQ /measurements records are not automatically hourly averages; the hourly /hours endpoint is separate. The last qualified Egypt OpenAQ inventory (10 Dec 2026) approved zero sensors as ground-truth labels and is historical, not a live 25 Dec inventory. Open-Meteo us_aqi is the U.S. AQI, not an Egyptian regulatory index; its CAMS Global route is model output and a seven-day API request does not guarantee seven complete forecast days. Open-Meteo and direct CAMS Global forecast paths are correlated, not independent ensemble members.
 - **Consumption:** Streamlit experiences expose validated AQI monitoring, monthly and historical analytics, seasonal analysis, and governed research outputs.
 
 **Data engineering highlights**
