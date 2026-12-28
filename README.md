@@ -8,7 +8,7 @@
 <p align="center"><em>Building reliable data platforms — from raw events to trusted, decision-ready data.</em></p>
 
 <p align="center">
-  <a href="https://saadawy-portfolio.vercel.app">Portfolio</a> ·
+  <a href="https://saadawy-portfolio.vercel.app/">Portfolio</a> ·
   <a href="https://linkedin.com/in/muhammad-saadawy">LinkedIn</a> ·
   <a href="https://github.com/Saadawy-AI">GitHub</a>
 </p>
@@ -232,7 +232,7 @@ Expected graduation: **2027**
 ## Connect
 
 <p align="center">
-  <a href="https://saadawy-portfolio.vercel.app">
+  <a href="https://saadawy-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/muhammad-saadawy">
