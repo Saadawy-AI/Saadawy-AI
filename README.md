@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="https://saadawy-portfolio.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/Saadawy-AI/portfolio/blob/main/public/cv.pdf">Resume (PDF)</a> ·
   <a href="https://linkedin.com/in/muhammad-saadawy">LinkedIn</a> ·
   <a href="https://github.com/Saadawy-AI">GitHub</a>
 </p>
