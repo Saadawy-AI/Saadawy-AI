@@ -4,7 +4,7 @@
 
 <h1 align="center">Muhammad Mostafa Saadawy Amin</h1>
 
-<h3 align="center">Data Engineer | Big Data & Distributed Systems | Analytics Engineering</h3>
+<h3 align="center">Junior Data Engineer | Batch & Streaming Pipelines | Lakehouse & Data Modeling</h3>
 <p align="center"><em>Building reliable data platforms — from raw events to trusted, decision-ready data.</em></p>
 
 <p align="center">
@@ -12,10 +12,6 @@
   <a href="https://github.com/Saadawy-AI/portfolio/blob/main/public/cv.pdf">Resume (PDF)</a> ·
   <a href="https://linkedin.com/in/muhammad-saadawy">LinkedIn</a> ·
   <a href="https://github.com/Saadawy-AI">GitHub</a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Saadawy-AI&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -32,20 +28,18 @@
 
 ## About
 
-I'm a **Computer Science & Artificial Intelligence undergraduate at Minia National University**, with expected graduation in **2027**, focused on building dependable data platforms and distributed data systems.
+Final-year **Computer Science & Artificial Intelligence** student at **Minia National University** (expected **2027**), based in Minya, Egypt. I build batch and streaming data pipelines: ingestion, validation, processing, orchestration, dimensional modeling and analytics.
 
-I work across the data lifecycle: ingestion, validation, batch and streaming processing, orchestration, lakehouse storage, dimensional modeling, and analytics. I enjoy turning complex source data into well-governed datasets and applications that people can use with confidence.
+**Open to Data Engineering internships and junior roles** in Cairo, hybrid or remote.
 
-**Open to Data Engineering Internships and Junior Data Engineer opportunities** in Cairo, hybrid, or remote.
+## Highlights
 
-## Engineering Highlights
+- **[EAQI](https://github.com/Saadawy-AI/Egypt-Air-Quality-Intelligence-Platform):** an air-quality data platform with a 27-governorate scope, on Event Hubs, Databricks, Delta Lake and Airflow.
+- **[Distributed cluster](https://github.com/Saadawy-AI/fhvhv-distributed-data-cluster):** Spark on K3s across four devices (three workers, 32 cores, ~20 GiB RAM).
+- **[Real-time pipeline](https://github.com/Saadawy-AI/SmartCity):** simulated IoT events through Kafka and Spark Structured Streaming to Parquet.
+- **Training:** Huawei Big Data Associate (95%) and DEPI Microsoft Data Engineer (Top Performer).
 
-- **End-to-End Data Platform:** Developing EAQI for a **27-governorate reporting scope**, with provider-specific coverage gates. It has three implemented external API adapters with distinct semantics: optional-key OpenAQ station/sensor measurements, Open-Meteo Air Quality CAMS Global model output, and Open-Meteo Weather grid forecasts. CAMS EAC4 / direct CAMS archives remain separate research products.
-- **Distributed Big Data Infrastructure:** Built a four-device Kubernetes (K3s) environment with three Spark worker nodes, **32 CPU cores**, and approximately **20 GiB RAM**, connected through a Tailscale mesh network.
-- **Lakehouse & Data Modeling:** Designed Bronze, Silver, and Gold data layers, dimensional warehouse models, and data-processing workflows using Spark, MinIO, and Airflow.
-- **Batch & Streaming:** Worked with Apache Spark, PySpark, Kafka, and Spark Structured Streaming to build data processing workflows.
-- **Analytics Engineering:** Developed an OLTP-to-warehouse pipeline using **Star Schema** modeling, then added XGBoost-based sales forecasting and a Streamlit dashboard.
-- **Applied Machine Learning:** Built end-to-end predictive applications, including a CatBoost road-collision severity model with preprocessing, feature engineering, and leakage-aware evaluation.
+---
 
 ## Experience & Training
 
@@ -96,19 +90,13 @@ An end-to-end air-quality data engineering and analytics platform built around E
 </p>
 
 **Architecture**
-- **Ingestion & transport:** Python ingestion, normalization, validation, lineage, and Azure Event Hubs using the Kafka protocol; local Kafka supports development and diagnostics.
-- **Lakehouse & processing:** ADLS Gen2 organized into **Bronze → Silver → Gold**, with Azure Databricks, PySpark, and Delta Lake for distributed processing and curated datasets.
-- **Orchestration:** Apache Airflow coordinates ingestion, Databricks workflows, publication checks, retries, and platform-health monitoring.
-- **Operational PostgreSQL (verified local implementation):** A separate PostgreSQL 16 database, `egypt_air_operations`, with **10 public tables and 6 foreign-key relationships** for service inventory/telemetry, control-action audit, stored anomaly-alert history, and notification lifecycle. Airflow metadata lives in a separate PostgreSQL service; analytical dimensions and facts belong to the Databricks / Delta Lake warehouse, not PostgreSQL OLAP.
-- **Platform Operations Center:** A separate local six-tab Streamlit application for service telemetry, historical anomaly records, notifications, read-only Airflow visibility, database diagnostics, and audit. The 11 December 2026 local closeout recorded HTTP 200 and a Streamlit AppTest with zero exceptions. The hourly pollutant anomaly detector is parked; historical alert records do not imply live scoring.
-- **Source and forecast governance:** OpenAQ /measurements records are not automatically hourly averages; the hourly /hours endpoint is separate. The last qualified Egypt OpenAQ inventory (10 Dec 2026) approved zero sensors as ground-truth labels and is historical, not a live 25 Dec inventory. Open-Meteo us_aqi is the U.S. AQI, not an Egyptian regulatory index; its CAMS Global route is model output and a seven-day API request does not guarantee seven complete forecast days. Open-Meteo and direct CAMS Global forecast paths are correlated, not independent ensemble members.
-- **Consumption:** Streamlit experiences expose validated AQI monitoring, monthly and historical analytics, seasonal analysis, and governed research outputs.
+- **Ingestion:** Python collectors for OpenAQ, Open-Meteo Air Quality (CAMS Global model output) and Open-Meteo Weather, with validation and lineage, sent to Azure Event Hubs over the Kafka protocol.
+- **Lakehouse:** Bronze → Silver → Gold on ADLS Gen2, processed with Azure Databricks, PySpark and Delta Lake.
+- **Orchestration:** Apache Airflow for ingestion, Databricks jobs, publication checks, retries and health monitoring.
+- **Operations (local):** a separate PostgreSQL 16 database and a Streamlit Operations Center for telemetry, alerts history and audit.
+- **Consumption:** Streamlit views for AQI monitoring, historical and seasonal analysis.
 
-**Data engineering highlights**
-- Source-aware data contracts, validation, and lineage across provider event time, retrieval time, model vintage, and publication time.
-- UTC event-time handling with Africa/Cairo reporting conventions.
-- Dimensional analytics and explicit completeness checks for governorate-level products.
-- Separate operational products from exploratory machine-learning research.
+**Data notes:** Open-Meteo values are model output, not station measurements, and its `us_aqi` is the U.S. index rather than an Egyptian regulatory one.
 
 **ML governance:** The five-day PM2.5 / PM10 experiment is explicitly **research-only** and is not presented as an approved operational forecast or regulatory air-quality guidance.
 
@@ -156,7 +144,7 @@ An end-to-end platform for NYC For-Hire Vehicle trip-duration prediction, deploy
 An end-to-end analytics platform that extends an operational Java Swing and SQL Server application with synthetic transactional data, a dimensional ETL pipeline, sales forecasting, and a deployed dashboard.
 
 **Highlights**
-- Generated realistic sales data covering 18 months.
+- Generated 18 months of **synthetic** sales data.
 - Transformed OLTP data into a **Star Schema** with fact and dimension tables.
 - Built an XGBoost model for daily sales forecasting.
 - Delivered an interactive Streamlit dashboard for actual-versus-forecast analysis.
@@ -184,8 +172,8 @@ A machine learning application that predicts road-collision severity from accide
 
 **Highlights**
 - Data cleaning, exploratory analysis, and feature engineering.
-- Model benchmarking and hyperparameter tuning.
-- CatBoost benchmarking and hyperparameter tuning, with leakage-aware evaluation; no unverified accuracy metric is published.
+- The live demo is an educational app; its model is not verified as identical to the retrained notebook.
+- Multi-class CatBoost on 46,707 UK records, retrained after removing a target-leaking feature.
 - Interactive Streamlit application for predictions.
 
 **Stack:** Python · Pandas · NumPy · Scikit-learn · CatBoost · Streamlit
@@ -202,17 +190,17 @@ A machine learning application that predicts road-collision severity from accide
 | Area | Technologies |
 |---|---|
 | **Programming** | Python, SQL, Java, C++, C# |
-| **Data Engineering** | ETL / ELT, Data Warehousing, Star Schema, Data Modeling, Batch Processing |
-| **Big Data & Streaming** | Apache Spark, PySpark, Kafka, Flink, Hadoop, HDFS, MapReduce, YARN, Hive, HBase, Flume |
-| **Orchestration & Storage** | Apache Airflow, dbt, MinIO, Delta Lake, PostgreSQL, MySQL, SQL Server, SQLite |
-| **Machine Learning** | Scikit-learn, XGBoost, CatBoost, LightGBM, Feature Engineering, Model Evaluation, NLP |
-| **Cloud & DevOps** | Azure Data Factory, Azure Synapse Analytics, Azure Databricks, Azure Stream Analytics, Docker, Kubernetes (K3s), GitHub Actions |
-| **Tools** | Git, Linux, Jupyter Notebook, Streamlit, Tailscale |
+| **Data Engineering** | ETL / ELT, Data Warehousing, Data Modeling, Batch & Stream Processing |
+| **Used in projects** | Apache Spark, Kafka, Airflow, Databricks, Delta Lake, MinIO, PostgreSQL, SQL Server, Docker, K3s, GitHub Actions |
+| **Machine Learning** | Scikit-learn, XGBoost, CatBoost |
+| **Training exposure** | Hadoop, HDFS, MapReduce, YARN, Hive, HBase, Flink, Flume, Azure Data Factory, Synapse, Stream Analytics |
+
+---
 
 ## Education
 
 **B.Sc. in Computer Science & Artificial Intelligence**  
-Minya National University (MNU)  
+Minia National University  
 Expected graduation: **2027**
 
 ---
@@ -250,5 +238,3 @@ Expected graduation: **2027**
 <p align="center">
   <i>Building reliable data systems that turn complex data into useful decisions.</i>
 </p>
-
-<!-- Profile repository ordering refresh: position 1 of 14 -->
